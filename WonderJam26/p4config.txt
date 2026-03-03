@@ -1,0 +1,4 @@
+P4PORT=ssl:perforce.uqac.ca:1666
+P4USER=llablanche
+P4CLIENT=wonderjam26_dev
+P4IGNORE=.p4ignore.txt;.gitignore
